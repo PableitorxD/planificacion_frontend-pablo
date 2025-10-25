@@ -1,0 +1,139 @@
+/* Fondo degradado */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+
+  /* background: linear-gradient(
+    135deg,
+    rgba(66, 79, 113, 0.95),
+  ); */
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+  animation: fadeIn 0.3s ease;
+
+   /* ✅ Permite desplazamiento si el modal es más alto que la pantalla */
+  overflow-y: auto;
+
+  /* Animación suave */
+  animation: fadeIn 0.3s ease;
+  backdrop-filter: blur(4px); /* 🔹 Efecto de desenfoque opcional */
+
+   /* 💡 Transición suave de tamaño */
+  transition: width 0.2s ease;
+}
+
+/* 📱 Ajuste responsivo */
+@media (max-width: 768px) {
+  .modal {
+    max-width: 95%;
+  }
+}
+
+/* Contenedor del modal  completo */
+.modal {
+  background-color: #ffffff;
+  border-radius: 10px;
+    /* 🔹 Más ancho — ocupa buena parte de la pantalla */
+  width: 70%;
+  max-width: 1000%;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+  overflow: hidden;
+  animation: slideUp 0.3s ease;
+   margin: 2rem 0; /* 🔹 margen vertical para que no quede pegado arriba */
+  font-family: "Poppins", sans-serif;
+  }
+
+  /* para qwue sea respons */
+  @media (min-width: 1200px) {
+  .modal {
+    max-width: 1100px; /* 💥 Más espacio en monitores grandes */
+  }
+}
+
+
+/* 🧭 Cabecera del modal (azul institucional) */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 1.8rem;
+  background-color: #2a3964; /* 🔵 Azul institucional UAGRM */
+  border-bottom: 2px solid #1e2b4d; /* un tono más oscuro */
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  border-top-left-radius: 14px;
+  border-top-right-radius: 14px;
+}
+
+/* 🏷️ Título */
+.header h3 {
+  font-size: 1.25rem;
+  font-weight: 500;
+  color: #ffffff; /* Texto blanco sobre azul */
+}
+
+
+/* ❌ Botón cerrar */
+.closeBtn {
+  background: none;
+  border: none;
+  color: #ffffff; /* Blanco por defecto */
+  cursor: pointer;
+  transition: color 0.2s ease, transform 0.1s ease;
+}
+.closeBtn:hover {
+  color: #dc2626; /* 🔴 Rojo institucional al pasar el mouse */
+  transform: scale(1.1);
+}
+
+
+
+ /* 📜 Contenido scrollable del modal */
+.content {
+  padding: 1.5rem 2rem;
+  max-height: 85vh; /* un poco más alto */
+  overflow-y: auto;
+  scroll-behavior: smooth;
+}
+
+
+/* Animaciones */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* 🎯 Uniformar todos los labels dentro del modal */
+.modal label,
+.modal .formLabel {
+  display: block;
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;       /* Grosor consistente */
+  font-size: 0.95rem;     /* Tamaño uniforme */
+  color: #2a3964;         /* Azul institucional */
+  margin-bottom: 0.35rem;
+  line-height: 1.2;
+  letter-spacing: 0.3px;
+}

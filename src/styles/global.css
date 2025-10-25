@@ -1,0 +1,98 @@
+/* ==== RESETEO GLOBAL ==== */
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow-y: auto; /* ✅ Habilita scroll vertical */
+  font-family: "Poppins", "Segoe UI", sans-serif;
+  background-color: #f4f4f9;
+  color: #111;
+  box-sizing: border-box;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: inherit;
+}
+
+/* ==== LAYOUT GENERAL ==== */
+.layout {
+  display: flex;
+  flex-direction: column; /* ✅ Asegura que los hijos se apilen verticalmente */
+  min-height: 100vh;      /* Ocupa toda la pantalla */
+  overflow-y: auto;       /* ✅ Permite scroll cuando el contenido crece */
+  background-color: #f4f4f9;
+}
+
+/* ==== CONTENIDO ==== */
+.content {
+  flex: 1;
+  background: #f4f4f9;
+  padding: 2rem;
+  overflow-y: auto; /* ✅ Scroll si el contenido del certificado es largo */
+}
+
+.content h1 {
+  margin-bottom: 1.5rem;
+  color: #2a3964;
+  font-weight: 600;
+}
+
+/* ==== FORMULARIO ==== */
+.content form {
+  display: flex;
+  flex-direction: column;
+  max-width: 400px;
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.content label {
+  margin: 0.5rem 0 0.2rem;
+  font-weight: 500;
+  color: #2a3964;
+}
+
+.content input {
+  padding: 0.6rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+  transition: border-color 0.2s ease;
+}
+
+.content input:focus {
+  border-color: #2a3964;
+  outline: none;
+}
+
+.content button {
+  background: #003366;
+  color: white;
+  border: none;
+  padding: 0.8rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.content button:hover {
+  background: #2a3964;
+}
+
+/* ==== SCROLLBAR PERSONALIZADA (opcional) ==== */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2a3964;
+  border-radius: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #e0e3eb;
+}

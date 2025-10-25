@@ -1,0 +1,219 @@
+/* 🎓 Estilos generales compartidos entre módulos */
+.container {
+  background-color: #f8f9fa;
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* 🏷️ Título principal */
+.sectionTitle {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #2a3964;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+/* 🪶 Subtítulos */
+.subTitle {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #2a3964;
+  margin-bottom: 0.5rem;
+}
+
+/* 📋 Formularios */
+.formLabel {
+  display: block;
+  font-weight: 600;
+  color: #2a3964;
+  margin-bottom: 0.3rem;
+}
+
+.formControl,
+.formSelect {
+  width: 100%;
+  border-radius: 8px;
+  border: 1px solid #d8d8d8;
+  padding: 0.5rem 0.7rem;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+}
+
+.formControl:focus,
+.formSelect:focus {
+  border-color: #2a3964;
+  box-shadow: 0 0 0 0.2rem rgba(42, 57, 100, 0.25);
+  outline: none;
+}
+
+/* 🎨 Botones */
+.btnPrimary {
+  background-color: #2a3964;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 0.5rem 1.3rem;
+  font-weight: 500;
+  transition: background-color 0.3s ease;
+}
+
+.btnPrimary:hover {
+  background-color: #1e2b4d;
+}
+
+.btnDanger {
+  background-color: #880000;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 0.5rem 1.3rem;
+  font-weight: 500;
+  transition: background-color 0.3s ease;
+}
+
+.btnDanger:hover {
+  background-color: #660000;
+}
+
+/* 📦 Tabla */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+}
+
+.table th {
+  background-color: #2a3964;
+  color: #fff;
+  padding: 0.7rem;
+  text-align: center;
+  font-weight: 600;
+}
+
+.table td {
+  text-align: center;
+  padding: 0.6rem;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.table tr:hover {
+  background-color: #f2f4f8;
+}
+
+/* 🧱 Card general */
+.card {
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 1.2rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.07);
+}
+
+/* 🧩 NUEVO: Layout del formulario en dos columnas */
+.twoColumnForm {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* dos columnas iguales */
+  gap: 1.2rem 2rem;
+  background-color: #fff;
+  padding: 1.5rem 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+@media (max-width: 900px) {
+  .twoColumnForm {
+    grid-template-columns: 1fr; /* una sola columna en pantallas pequeñas */
+  }
+}
+
+/* Contenedor del botón */
+.formButtonContainer {
+  grid-column: 1 / -1; /* ocupa ambas columnas */
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 1.5rem;
+}
+
+/* Divider */
+.titleDivider {
+  border: 0;
+  height: 1px;
+  background-color: #e0e0e0;
+  margin-bottom: 1rem;
+}
+.title {
+  text-align: center;          /* centra el texto horizontalmente */
+  font-size: 1.8rem;           /* tamaño visual atractivo */
+  font-weight: 900;            /* negrita */
+  color: #2a3964;              /* azul institucional */
+  margin-bottom: 1.5rem;       /* separación con el formulario */
+  margin-top: 0.5rem;
+}
+
+
+/* ------------Card Flotante --------------------*/
+/* 🧩 Panel contenedor del formulario o la tabla */
+.panel {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  padding: 1.5rem;
+  margin-top: 1.5rem;
+  transition: all 0.3s ease-in-out;
+}
+
+/* 🧱 Contenedor del botón “Crear nueva entidad” */
+/* .centerBtn {
+  display: flex;
+  justify-content: center;
+  margin-top: 1rem;
+} */
+
+/* 🏷️ Título principal */
+.title {
+  text-align: center;
+  font-weight: 700;
+  color: #2a3964;
+  margin-bottom: 1rem;
+}
+
+/* 🏗️ Contenedor general */
+.formContainer {
+  padding: 1rem 2rem;
+}
+
+.modalOverlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+.modalContent {
+  background: #fff;
+  width: 60%;
+  max-width: 800px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  overflow: hidden;
+}
+
+.modalHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #2a3964;
+  color: #fff;
+  padding: 0.8rem 1rem;
+  font-weight: 600;
+}
+
+.modalBody {
+  padding: 1.5rem;
+}

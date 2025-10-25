@@ -1,0 +1,14 @@
+.footer {
+  background: linear-gradient(90deg, #f5f7fa, #ffffff); 
+  text-align: center;
+  padding: 0.2rem;
+  font-size: 0.85rem;
+  color: #555;
+  border-top: 1px solid #ddd;
+}
+
+.version {
+  font-size: 0.75rem;
+  color: #888;
+  margin-top: 0.3rem;
+}
